@@ -1,5 +1,3 @@
-# Tymowyn Meiv'coia
-
 * Half-sun-elf-half-human
 * Age 23
 * Warlock, Level 5, Celestial Patron, Pact of the Chain
