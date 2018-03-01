@@ -1,25 +1,24 @@
 * Half-sun-elf-half-human
-* Age 23
-* Warlock, Level 5, Celestial Patron, Pact of the Chain
+* Age 22
 
 ![Tymowyn](https://abload.de/img/tymowynfjogj.jpg)
 
 ## Quick summary:
 
 
-* Born and raised in Yosmyar, a sun elven society in ?Westwood?
+* Born and raised in Yosmyar, a sun elven society in ???
 * Mother sun elf, father human
 * Was a social outcast due to his halfblood status
 * Has found friends in a village of sprites, and one in particular, Farina
 * Met Esvania, an ancient powerful unicorn, on his 20th birthday
 * Entered a pact with her to bring Good to the world
 * Set out with Farina to do just that
-* Spent three years in waterdeep, helping people there
-* Joined the Hunters Guild
+* Spent two years in ???, helping people there
+* ??? Mercenary ???
 
 ## Backstory
 
-Tymowyn Meiv'coia (Meiv'coia: To balance life) was born in Yosmyar, a sun elven society in ?Westwood?, lead by the noble House of Arothil. His mother was the sun elf Sai'sivy... while the father was Arthur Greenstein, a human traveling bard. He wanted to learn stories from the elves in Yosmyar. While generally having a contemptuous attitude towards humans, Arthur had a way with words that enabled him to nonetheless learn some the stories he longed for. His mother and father had a secret liaison, lasting about a month, while his father stayed near the village.  
+Tymowyn Meiv'coia (Meiv'coia: To balance life) was born in Yosmyar, a sun elven society in ???, lead by the noble House of Arothil. His mother was the sun elf Sai'sivy... while the father was Arthur Greenstein, a human traveling bard. He wanted to learn stories from the elves in Yosmyar. While generally having a contemptuous attitude towards humans, Arthur had a way with words that enabled him to nonetheless learn some the stories he longed for. His mother and father had a secret liaison, lasting about a month, while his father stayed near the village.  
 One day, though, he vanished. Some time later, it became apparent that Sai'sivy was pregnant. Not having an official mate, it was wildly speculated who the father was. While it was not a taboo having an unmarital child, the outrage was vast as the child was discovered to be half human.  
 Sai'sivy was allowed to stay and raise her child in Yosmyar, but the circumstances lead to her and her childs status as a social outcast.
 
@@ -62,51 +61,4 @@ They said farewell to the villagers - many teary-eyed, especially Farinas mother
 For the next two years, Tymowyn and Farina spent their time in and around Waterdeep. There was much Good to do here, so it did not get boring. However, one ?season? evening, Tymowyn was relaxing in ?Thunderkeg? Tavern, which he frequented, he saw an ad on the blackboard: "Join the Hunter's Guild today!"  
 Intrigued about the guild description, Tymowyn thought about it. He cam to the conclusion that The Hunters Guild would let him increase the reach of his actions, allowing him to bring more Good to the world. 
 
-So he set out to Neverwinter...
-
-This brings us to today. I will take a rest - having told Tymowyns story until now. I'll let Adam take over:
-
-Turning off the High Road towards your destination as the map in your pocket directs, you travel through the rural areas around Neverwinter. Slowly, the worked fields give way to unkept wilderness as you enter a forest road. The day is warm and the sun stands high in the sky.
-
-Pressing further you see a pristine but simple stone arch spanning the road, with no walls at either side.
-
-Traveling through it, and for a split-second, it is as something passed over you throwing a shadow. You look up into the sky through the canopy of trees but can not see anything.
-
-As you travel down the road, the forest slowly clears and opens into a large well-trimmed grass field with ornamentally cut hedges and one large paved road leading to a large mansion in the distance.
-
-Walking through the grounds and arriving at the mansion, you open the door and go inside.
-You have arrived at the Hunters Guild.
-
-Inside you register your letter of admittance with an elderly halfling woman, the receptionist.
-With you wait 4 other adventurers, and you are all led towards the back of the mansion where you encounter a tall redheaded woman for "orientation".
-Rebecca Ironwalde gives you a hard time during your entrance exam, which consists of her beating the 7 hells out of you.
-
-After your "exam" you are allowed to rest, and use any of the Guild's facilities, including the kitchen & mess hall, hospital, library or laboratories.
-
-The next day you are officially welcomed by Saphire von Rothchild, the CEO of the Hunters Guild, a tall blue feathered Aaracokra, she answers all of your questions and gives you your first set of quests or "jobs" as they are called in the Guild.
-
-Your party takes a rest and sets out the following day on their first task.
-
-Recently:
-
-After going through the Guild jobs as interns, completing them (albeit not without casualties) what is left of your group is welcomed into the Hunter's Guild as Initiate members. Your group consists of 3 members, You, Sylvia (a Druid) and Kashmir (a dark skinned Paladin).
-
-You are tasked with your fist Initiate Tier mission, providing security for the Hunter's Guild outpost within the Underdark which seeks to expand the Guild's recruitment activities.
-You settle into the hastily erected wooden building with a sole watchtower, acting as a beacon for arriving ships and barges, on an outcrop just at the entrance to the River of The Damned, overlooking a vast underground basin. When you look towards where you came, there is a small sliver of light marking the crack in the mountain you traversed to arrive.
-
-Looking at the basin waters, in the darkness, you sometimes can see lights move across it and in the distance, tall spires of light hang from the ceiling. The atmosphere is hot, eerie and oppressive, but you feel relatively safe on your small peninsula.
-Sometimes you spot various monstrous and humanoid denizens move about on the shore, and you spotted at least one or two Gnolls scurrying away from your watchtowers light, but they seem to be of no threat.
-
-The first few weeks pass without incident, however after a while you notice some supply-shipments coming in damaged or missing entirely.
-Soon after, whole barges start disappearing with their cargo and you report this diligently with the Sending Bead that was entrusted to you.
-The Guild promises to send a team to help you investigate.
-
-Before the group could arrive however, one night, or whatever passes for night down here, you are alarmed to fire all around you, the Outpost under attack from a force of Gnolls. There are at least 40 of them assaulting the Outpost from the land-bridge connecting the outcrop to the shore.
-
-You put up a valiant fight, but are overwhelmed quickly, it now dawns on you that this was planned meticulously.
-
-In the chaos of battle you lose track of your companions, and pass out from the smoke just to awaken in captivity of the Gnolls.
-You are being carried, tied to a pole, through what looks like winding tunnels of the Underdark. Your wounds make you lose consciousness multiple times during your journey, but you are certain there are at least two other survivors from the Outpost captive with you.
-
-You can not tell how much time has passed when you are untied, and unceremoniously tossed into a large steel cage.
-You pass out again from your wounds ripping open as you hit the flooring.
+So he set out to ???...
