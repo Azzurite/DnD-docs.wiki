@@ -41,7 +41,7 @@
 * Eldritch Blast
 * Truestrike
 
-### 4 Spells, Max 2 lvl 2
+### 4 Spells; max. 2: lvl 2
 
 | Level | Name           | Notes                      |
 | ----- | -------------- | -------------------------- |
@@ -57,7 +57,7 @@
 * Truestrike
 * Prestidigitation
 
-### 5 Spells, Max 4 lvl 2
+### 5 Spells; max. 4: lvl 2
 
 | Level | Name           | Notes                      |
 | ----- | -------------- | -------------------------- |
@@ -69,7 +69,7 @@
 
 ## Level 5
 
-### 6 Spells, max 2 lvl 3, max 3 lvl 2
+### 6 Spells; max. 2: lvl 3, max. 3: lvl 2
 
 | Level | Name           | Notes                      |
 | ----- | -------------- | -------------------------- |
