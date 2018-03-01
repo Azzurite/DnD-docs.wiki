@@ -16,12 +16,17 @@
 
 ## Level 2
 
-### 2 Cantrips
+### Cantrips: 2
 
 * Eldritch Blast
 * Truestrike
 
-### 3 Spells, lvl 1
+### Spells
+
+| Level | Amount |
+| ----- | ------ |
+| 1     | 3      |
+| Total | 3      |
 
 | Level | Name           | Notes                      |
 | ----- | -------------- | -------------------------- |
@@ -36,12 +41,13 @@
 
 ## Level 3
 
-### 2 Cantrips
+### Spells
 
-* Eldritch Blast
-* Truestrike
-
-### 4 Spells; max. 2: lvl 2
+| Level | Amount |
+| ----- | ------ |
+| 2     | 2      |
+| 1     | 2      |
+| Total | 4      |
 
 | Level | Name           | Notes                      |
 | ----- | -------------- | -------------------------- |
@@ -52,12 +58,18 @@
 
 ## Level 4
 
-### 3 Cantrips
+### Cantrips: 3
 * Eldritch Blast
 * Truestrike
 * Prestidigitation
 
-### 5 Spells; max. 4: lvl 2
+### Spells
+
+| Level | Amount |
+| ----- | ------ |
+| 2     | 4      |
+| 1     | 1      |
+| Total | 5      |
 
 | Level | Name           | Notes                      |
 | ----- | -------------- | -------------------------- |
@@ -69,7 +81,14 @@
 
 ## Level 5
 
-### 6 Spells; max. 2: lvl 3, max. 3: lvl 2
+### Spells
+
+| Level | Amount |
+| ----- | ------ |
+| 3     | 2      |
+| 2     | 3      |
+| 1     | 1      |
+| Total | 6      |
 
 | Level | Name           | Notes                      |
 | ----- | -------------- | -------------------------- |
