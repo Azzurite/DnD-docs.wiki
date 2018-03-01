@@ -78,7 +78,6 @@
 | 2     | Flaming Sphere | 2d6=7 fire dex save        |
 | 1     | Witch Bolt     | 2d12=13 sp. attack         |
 
-
 ## Level 5
 
 ### Spells
@@ -108,6 +107,69 @@
 | 2     | Mind Spike          | 4d8=18 psychic int save    |
 | 1     | Guiding Bolt        | 6d6=21 radiant sp attack   |
 | 2     | Shatter             | 4d8=18 thunder con save    |
+
+## Level 6
+
+### Spells
+
+| Level | Amount |
+| ----- | ------ |
+| 3     | 4      |
+| 2     | 2      |
+| 1     | 1      |
+| Total | 7      |
+
+## Level 7
+
+### Spells
+
+| Level | Amount |
+| ----- | ------ |
+| 4     | 2      |
+| 3     | 3      |
+| 2     | 2      |
+| 1     | 1      |
+| Total | 8      |
+
+
+## Level 8
+
+### Spells
+
+| Level | Amount |
+| ----- | ------ |
+| 4     | 4      |
+| 3     | 2      |
+| 2     | 2      |
+| 1     | 1      |
+| Total | 9      |
+
+
+## Level 9
+
+### Spells
+
+| Level | Amount |
+| ----- | ------ |
+| 5     | 2      |
+| 4     | 3      |
+| 3     | 2      |
+| 2     | 2      |
+| 1     | 1      |
+| Total | 10     |
+
+## Level 10
+
+### Spells
+
+| Level | Amount |
+| ----- | ------ |
+| 5     | 4      |
+| 4     | 2      |
+| 3     | 2      |
+| 2     | 2      |
+| 1     | 1      |
+| Total | 11     |
 
 ![Tymowyn](https://abload.de/img/tymowynfjogj.jpg)
 
