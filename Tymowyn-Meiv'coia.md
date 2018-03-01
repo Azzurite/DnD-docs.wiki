@@ -16,6 +16,82 @@
 * Spent two years in ???, helping people there
 * ??? Mercenary ???
 
+## Level 2
+
+### 2 Cantrips
+
+* Eldritch Blast
+* Truestrike
+
+### 3 Spells, lvl 1
+
+| Level | Name           | Notes                      |
+| ----- | -------------- | -------------------------- |
+| 1     | Cure Wounds    |                            |
+| 1     | Witch Bolt     | 1d12=6,5 sp. attack        |
+
+#### Potential spells
+
+| Level | Name                | Notes                      |
+| ----- | ------------------- | -------------------------- |
+| 1     | Guiding Bolt        | 4d6=14 radiant sp. attack  |
+
+## Level 3
+
+### 2 Cantrips
+
+* Eldritch Blast
+* Truestrike
+
+### 4 Spells, Max 2 lvl 2
+
+| Level | Name           | Notes                      |
+| ----- | -------------- | -------------------------- |
+| 1     | Cure Wounds    |                            |
+| 2     | Invisibility   |                            |
+| 2     | Flaming Sphere | 2d6=7 fire dex save        |
+| 1     | Witch Bolt     | 2d12=13 sp. attack         |
+
+## Level 4
+
+### 3 Cantrips
+* Eldritch Blast
+* Truestrike
+* Prestidigitation
+
+### 5 Spells, Max 4 lvl 2
+
+| Level | Name           | Notes                      |
+| ----- | -------------- | -------------------------- |
+| 1     | Cure Wounds    |                            |
+| 2     | Invisibility   |                            |
+| 2     | Flaming Sphere | 2d6=7 fire dex save        |
+| 1     | Witch Bolt     | 2d12=13 sp. attack         |
+
+
+## Level 5
+
+### 6 Spells, Max 2 lvl 3
+
+| Level | Name           | Notes                      |
+| ----- | -------------- | -------------------------- |
+| 1     | Cure Wounds    |                            |
+| 2     | Invisibility   |                            |
+| 3     | Revivify       |                            |
+| 2     | Flaming Sphere | 3d6=10,5 fire dex save     |
+| 3     | Thunder Step   | 3d10=16,5 thunder con save |
+| 1     | Witch Bolt     | 2d12=19,5 sp. attack       |
+
+#### Potential spells
+
+| Level | Name                | Notes                      |
+| ----- | ------------------- | -------------------------- |
+| 2     | Ray of Enfeeblement | sp attack                  |
+| 2     | Mirror Image        |                            |
+| 2     | Mind Spike          | 4d8=18 psychic int save    |
+| 1     | Guiding Bolt        | 6d6=21 radiant sp attack   |
+| 2     | Shatter             | 4d8=18 thunder con save    |
+
 ## Backstory
 
 Tymowyn Meiv'coia (Meiv'coia: To balance life) was born in Yosmyar, a sun elven society in ???, lead by the noble House of Arothil. His mother was the sun elf Sai'sivy... while the father was Arthur Greenstein, a human traveling bard. He wanted to learn stories from the elves in Yosmyar. While generally having a contemptuous attitude towards humans, Arthur had a way with words that enabled him to nonetheless learn some the stories he longed for. His mother and father had a secret liaison, lasting about a month, while his father stayed near the village.  
