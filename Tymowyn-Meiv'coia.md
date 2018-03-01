@@ -58,7 +58,7 @@ He had more immediate matters to attend to.
 
 They said farewell to the villagers - many teary-eyed, especially Farinas mother - and then set out, Farina on Tymowyns shoulder, out of the forest and in direction of the coast.
 
-For the next two years, Tymowyn and Farina spent their time in and around Waterdeep. There was much Good to do here, so it did not get boring. However, one ?season? evening, Tymowyn was relaxing in ?Thunderkeg? Tavern, which he frequented, he saw an ad on the blackboard: "Join the Hunter's Guild today!"  
-Intrigued about the guild description, Tymowyn thought about it. He cam to the conclusion that The Hunters Guild would let him increase the reach of his actions, allowing him to bring more Good to the world. 
+For the next two years, Tymowyn and Farina spent their time in and around ???. There was much Good to do here, so it did not get boring. However, one ?season? evening, Tymowyn was relaxing in ?Thunderkeg? Tavern, which he frequented, he saw an ad on the blackboard: "???"  
+Intrigued about ???, Tymowyn thought about it. He came to the conclusion that ??? would let him increase the reach of his actions, allowing him to bring more Good to the world. 
 
 So he set out to ???...
