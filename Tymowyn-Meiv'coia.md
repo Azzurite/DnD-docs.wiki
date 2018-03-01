@@ -78,6 +78,10 @@
 | 2     | Flaming Sphere | 2d6=7 fire dex save        |
 | 1     | Witch Bolt     | 2d12=13 sp. attack         |
 
+### Feats
+
+* Inspiring Leader
+
 ## Level 5
 
 ### Spells
