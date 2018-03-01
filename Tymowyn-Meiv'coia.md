@@ -1,8 +1,6 @@
 * Half-sun-elf-half-human
 * Age 22
 
-![Tymowyn](https://abload.de/img/tymowynfjogj.jpg)
-
 ## Quick summary:
 
 
@@ -91,6 +89,8 @@
 | 2     | Mind Spike          | 4d8=18 psychic int save    |
 | 1     | Guiding Bolt        | 6d6=21 radiant sp attack   |
 | 2     | Shatter             | 4d8=18 thunder con save    |
+
+![Tymowyn](https://abload.de/img/tymowynfjogj.jpg)
 
 ## Backstory
 
