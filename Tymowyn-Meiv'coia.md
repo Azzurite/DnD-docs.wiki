@@ -69,7 +69,7 @@
 
 ## Level 5
 
-### 6 Spells, Max 2 lvl 3
+### 6 Spells, max 2 lvl 3, max 3 lvl 2
 
 | Level | Name           | Notes                      |
 | ----- | -------------- | -------------------------- |
