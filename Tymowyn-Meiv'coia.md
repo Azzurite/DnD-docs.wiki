@@ -107,6 +107,7 @@
 | 2     | Mind Spike          | 4d8=18 psychic int save    |
 | 1     | Guiding Bolt        | 6d6=21 radiant sp attack   |
 | 2     | Shatter             | 4d8=18 thunder con save    |
+| 3     | Enemies Abound      | int save                   |
 
 ## Level 6
 
