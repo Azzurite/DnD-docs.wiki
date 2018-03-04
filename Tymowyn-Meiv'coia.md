@@ -55,7 +55,7 @@ He woke up - hours, days later? - no - the sprites were still gathered in that s
 
 He had more immediate matters to attend to.
 
-"Farina? Are you there?" - "Of course I am, my big, confused, friend", she giggled. "I have to leave... do you still want to come with me?" - "No, I don't." Since Tymowyn was just looking at her, with a shocked face, she added: "Are you dumb, you dummy? I'm just messing with you! Let's go!"
+"Farina? Are you there?" - "Of course I am, my big, confused, friend", she giggled. "I have to leave... do you still want to come with me?" - "... No, I don't." Since Tymowyn was just looking at her, with a shocked face, she added: "Are you dumb, you dummy? I'm just messing with you! Let's go!"
 
 They said farewell to the villagers - many teary-eyed, especially Farinas mother - and then set out, Farina on Tymowyns shoulder, out of the forest and in direction of the coast.
 
