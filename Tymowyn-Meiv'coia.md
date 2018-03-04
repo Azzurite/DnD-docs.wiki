@@ -4,14 +4,14 @@
 ## Quick summary:
 
 
-* Born and raised in Yosmyar, a sun elven society in ???
+* Born and raised in Yosmyar, a sun elven society in the Shiverdales
 * Mother sun elf, father human
 * Was a social outcast due to his halfblood status
 * Has found friends in a village of sprites, and one in particular, Farina
-* Met Esvania, an ancient powerful unicorn, on his 20th birthday
-* Entered a pact with her to bring Good to the world
+* Saw a vision of Esvania, an ancient powerful unicorn, on his 20th birthday
+* Entered a pact with her to bring good to the world
 * Set out with Farina to do just that
-* Spent two years in ???, helping people there
+* Spent two years in Dol Dalvion in the Kingdom of Valais, helping people there
 * ??? Mercenary ???
 
 
@@ -57,7 +57,9 @@ He had more immediate matters to attend to.
 
 "Farina? Are you there?" - "Of course I am, my big, confused, friend", she giggled. "I have to leave... do you still want to come with me?" - "... No, I don't..." Since Tymowyn was just looking at her, with a shocked face, she added: "Are you dumb, you dummy? I'm just messing with you! Let's go!"
 
-They said farewell to the villagers - many teary-eyed, especially Farinas mother - and then set out, Farina on Tymowyns shoulder, out of the forest and in direction of the coast.
+They said farewell to the villagers - many teary-eyed, especially Farinas mother - and then set out, Farina on Tymowyns shoulder, out of the forest and in direction of ??the village?? Berk on the coast.
+
+
 
 For the next two years, Tymowyn and Farina spent their time in and around ???. There was much Good to do here, so it did not get boring. However, one ?season? evening, Tymowyn was relaxing in ?Thunderkeg? Tavern, which he frequented, he saw an ad on the blackboard: "???"  
 Intrigued about ???, Tymowyn thought about it. He came to the conclusion that ??? would let him increase the reach of his actions, allowing him to bring more Good to the world. 
