@@ -19,49 +19,71 @@
 
 ## Backstory
 
-Tymowyn Meiv'coia (Meiv'coia: To balance life) was born in Yosmyar, a sun elven society in ???, lead by the noble House of Arothil. His mother was the sun elf Sai'sivy... while the father was Arthur Greenstein, a human traveling bard. He wanted to learn stories from the elves in Yosmyar. While generally having a contemptuous attitude towards humans, Arthur had a way with words that enabled him to nonetheless learn some the stories he longed for. His mother and father had a secret liaison, lasting about a month, while his father stayed near the village.  
-One day, though, he vanished. Some time later, it became apparent that Sai'sivy was pregnant. Not having an official mate, it was wildly speculated who the father was. While it was not a taboo having an unmarital child, the outrage was vast as the child was discovered to be half human.  
-Sai'sivy was allowed to stay and raise her child in Yosmyar, but the circumstances lead to her and her childs status as a social outcast.
-
-The years passed by, and while being an outcast is certainly not the perfect environment to raise a child in, Tymowyns loving mother made his childhood as good as it could be.
-
-During his later childhood Tymowyn, during one of his outings to the woods, came into contact with a sprite called Farina, who was part of the Sprite village of Nestleheim not far away from Yosmyar. The sprites and their village were known in Yosmyar, and they were generally regarded by the sun elves as a plague that shouldn't be here near their village. As a result, sun elves wandering alone were sometimes found sleeping on their way to and from the village - recalling tales about feeling a sting and their vision fading.  
-Farina was struck by a falling tree branch and now trapped between it and a root. Tymowyn heard the small voice screaming (in sylvan, which he did not know), and came closer to see what it was about.  
-The sprite immediately screamed "Stay away from me!" in his native tongue, which made Tymowyn stop. But he just smiled, shaked his head, and started to come closer again, saying "Don't be scared, I just want to help!" The sprite was desperately trying to reach its bow, but when Tymowyn removed the branch trapping her, accidentally touching her, she just went - "Oh..." - sensing the good in his heart.
-
-Farina was a young sprite, at least compared to others of her tribe, only half a century old. (Note: I've not really found much about sprite lifespan. I just assumed a "dieing of being old age" of around 500). She was a little skittish and longed to go exploring the world, which also made her some kind of an outcast, as the other sprites mostly wanted to stay for themselves. From this day, Farina and Tymowyn became friends.
-
-His life wasn't easy, as he was bullied by other elvish kids, but he stayed strong and pure through the help of his mother and the friendship with Farina, and soon other sprites, as he began spending more time with them than with the other elves.  
-Throughout his teen years, he was busy learning about the way of the words, arcana and history, mostly thanks to an older male sun elf who took pity in him, Karomis Arothil. He was one of the many grandchildren of the village elder, Kelqen Arothil. Karomis had secretly been giving him lessons on everything he needed to know.
-
-However, on Tymowyns 20th birthday, he was a fully grown half-elf now, there was a knock on his and his mothers house - it was Kelqen Aorthil himself.  
-He started talking to Tymowyns mother Sai'sivy and held this long monologue about how they had been very lenient on Sai'sivy and Tymowyn, and that this had to stop now, as Tymowyn was finally old enough. Tymowyn should be forced to leave the village.  
-Tymowyns mother started crying and pleading, but Tymowyn took her by the shoulders, looking at her very seriously and caring, and said: "Mother. You've given me a wonderful childhood, despite the... circumstances", where he gives Kelqen a glance, "... and you have been the best, most wonderful mother I could have asked for. But Kelqen is right - I do not belong here. I have not told you this yet, but I wanted to leave anyway. I'm ready and completely prepared." He turns to Kelqen - "Kelqen Arothil, I will be gone from this village by this evening. I hope we shall never meet again." Kelqens eyes, upon this insolent behaviour, for a moment, became clouded with fury. But he just collected himself, said "very well", and left.
-
-Tymowyn said his goodbyes to Karomis and his mother and left for Nestleheim - Farina wanted to leave with him.  
+Tymowyn Meiv'coia (Meiv'coia: To balance life) was born in Yosmyar, a sun elven society in the Shiverdales, lead by the noble House of Arothil. His mother was the sun elf Sai'sivy, while his father was Arthur Greenstein, a traveling human bard. He was traveling to gather stories, when he accidentally stumbled upon the elves in Yosmyar. While he was immediately driven away, Sai'sivy secretly went after him, as she wasn't as closed-minded as the rest of the elves. His mother and father had a secret liaison, lasting about a month, while his father stayed near the village.  
+One day, though, he simply vanished. Some time later, it became apparent that Sai'sivy was pregnant. Not having an official mate, it was wildly speculated who the father was. While it was not a taboo having an unmarital child, the outrage was vast as the child was discovered to be half human.  
+Sai'sivy was allowed to stay and raise her child in Yosmyar, but the circumstances lead to her and her childs status as social outcasts.  
+  
+The years passed by, and while being an outcast is certainly not the perfect environment to raise a child in, Tymowyns loving mother made his childhood as good as it could be.  
+  
+One fateful afternoon, during one of Tymowyns outings to the woods, he heard a small voice, in a language he could not understand, cry out in pain and fear. Immediately, Tymowyn rushed towards it and found a small sprite trapped between a fallen tree branch and a root. The sprites were known and despised by the people in Yosmyar, as a result, sun elves wandering alone were sometimes found sleeping on their way to and from Yosmyar - recalling tales about feeling a sting and their vision fading.  
+The sprite immediately screamed "Stay away from me!" in Elven, which made Tymowyn stop. But he just smiled, shaked his head, and started to come closer again, saying "Don't be scared, I just want to help!" The sprite was desperately trying to reach her bow, to land one of her poisoned arrows into Tymowyns veins, but when Tymowyn removed the branch trapping her, accidentally touching her, she just went - "Oh..." - sensing the good in his heart, immediately losing all fear.  
+From this day, Farina and Tymowyn started spending time together. Farina was also young, at least compared to others of her tribe, only half a century old. She was a little skittish and, like Tymowyn, longed to go exploring the world, which also made her some kind of an outcast, as the other sprites mostly wanted to stay for themselves.  
+They quickly became friends, and started to roam the larger area around their villages - the sprites also had a nearby village, called Nestleheim, of which Tymowyn must have been the first sun elf to know about. They were often gone for several days, traveling to the nearest settlements Tymowyn found in a map, but never engaging anybody else, preferring to stay hidden and just watch.  
+  
+Tymowyns life at Yosmyar wasn't easy, as he was bullied by other elvish kids, but he stayed strong and pure through the help of his mother and the friendship with Farina, and soon other sprites, as he began spending more time with them than with elves.  
+But Sai'sivy, Tymowyns mother, feared that his withdrawing and the teachers dislike of him would leave him without education that he may need later in life. Thus, she begged Karomis Arothil to give Tymowyn lessons. He was one of the many grandchildren of the village elder, Kelqen Arothil. Karomis and Sai'sivy had a romance, many, many years ago.  
+Karomis gave in, and during Tymowyns teen years, he gave Tymowyn secret lessons, on topics Karomis himself found interesting. Tymowyn greatly enjoyed learning, and he Karomis was a good teacher. Tymowyn devoured the books given to him, and learnt from Karomis about the way of the words, arcana and history.  
+  
+However, on Tymowyns 18th birthday, he was a fully grown half-elf now, there was a knock on his and his mothers house - it was Kelqen Aorthil, the village elder, himself.  
+He started talking to Tymowyns mother Sai'sivy and held a long monologue about how they had been very lenient on Sai'sivy and Tymowyn, and that this had to stop now, as Tymowyn was finally old enough. Tymowyn should be forced to leave the village.  
+Tymowyns mother started crying and pleading, but Tymowyn took her by the shoulders, looking at her very seriously and caring, and said: "Mother. You've given me a wonderful childhood, despite the... circumstances", where he gives Kelqen a glance, "... and you have been the best, most wonderful mother I could have asked for. But Kelqen is right - I do not belong here. I have not told you this yet, but I wanted to leave anyway. I'm ready and completely prepared." He turns to Kelqen - "Kelqen Arothil, I will be gone from this village by this evening - I hope we shall never meet again." Kelqens eyes, upon this insolent behaviour, for a moment, became clouded with fury. But he just collected himself, said "very well", and left.  
+  
+Tymowyn said his goodbyes to Karomis and his mother and left for Nestleheim - Farina wanted to leave with him, everything was prepared for this circumstance.  
 As he came close to the village though, something was different. There were none of the usual guards that greeted him, and a strange light was being emitted from the ground beneath the village.  
-When Tymowyn came closer, he saw what was causing it: a giant golden unicorn was standing there, looking in his direction. It was glowing so intensely that Tymowyn had to shield his eyes, which was when he heard a low, female voice manifest in his head - it was the most wonderful voice he ever heard: "Hello Tymowyn - I am Esvania. I have watched over this village and its people since its creation. I have also watched you - and I have an offer for you. Bind yourself to me, and I will grant you power you could have never dreamed of, power to eventually vanquish the greatest evils in this world. As your part of the pact, you will be required to venture out into the world and bring Good to it. Every action you take, everything you set out to do must have a positive effect on the world." She pauses. "How exactly you will go about this, is yours to figure out. What do you say?"  
-Tymowyn stood there, thinking. What is happening here? Was she being genuine? She must be... Now that his eyes adjusted a bit to the light, he saw the sprites, it must have been the whole village, standing all around Esvania.
-
-"All right. What do I have to do?"
-
-"Touch me."
-
-Not sure about where to touch this giant unicorn, Tymowyn just stretched out his hand and gently moved his hand to make contact with Esvanias cheek. The glow around Esvania began to create strands of light moving from her to his fingers. The strands got thicker the closer he moved his hand. As he touched the cheek, for a fraction of a second he saw an enormous flash of light - then darkness.
-
-...
-
-He woke up - hours, days later? - no - the sprites were still gathered in that semi-circle, but the light and Esvania were gone. The only thing he was left with was a strange feeling in his heart - something had changed. He would have to think about what, exactly, had changed, later. 
-
-He had more immediate matters to attend to.
-
-"Farina? Are you there?" - "Of course I am, my big, confused, friend", she giggled. "I have to leave... do you still want to come with me?" - "... No, I don't..." Since Tymowyn was just looking at her, with a shocked face, she added: "Are you dumb, you dummy? I'm just messing with you! Let's go!"
-
-They said farewell to the villagers - many teary-eyed, especially Farinas mother - and then set out, Farina on Tymowyns shoulder, out of the forest and in direction of ??the village?? Berk on the coast.
-
-
-
-For the next two years, Tymowyn and Farina spent their time in and around ???. There was much Good to do here, so it did not get boring. However, one ?season? evening, Tymowyn was relaxing in ?Thunderkeg? Tavern, which he frequented, he saw an ad on the blackboard: "???"  
-Intrigued about ???, Tymowyn thought about it. He came to the conclusion that ??? would let him increase the reach of his actions, allowing him to bring more Good to the world. 
-
-So he set out to ???...
+When Tymowyn came closer, he saw a bright golden flash - and then darkness. He looked around, but the only thing he could see was his body, bathed in golden light, just standing in this black void. He tapped around, seemingly standing on soft solid ground, but nothing was there. A few seconds passed, when a sliver of light appeared far, far in front of him. It seemed to grow bigger - it was coming closer. First, he could not make it out, but after a few more seconds, he saw what it was: a giant golden unicorn, running at him in full gallop. But he did not only see the unicorn - it was also illuminating the area around it, where previously Tymowyn had only seen blackness: a wonderful, completely golden forest with intricate trees, roots, grass and flowers. But when the unicorn moved, the vegetation behind it seemed to disappear again into the void. It was as if the unicorn was the only reason the forest around it existed.  
+When it came close, it slowed, and it was glowing so intensely that Tymowyn had to shield his eyes. Then, he heard a low, carefully-spoken, female voice manifest in his head - it was the most wonderful voice he ever heard: "Hello Tymowyn - I am Esvania. I have watched over Nestleheim and its people since its creation. I have also watched you - and I have an offer for you. Bind yourself to me, and I will grant you power you could have never dreamed of, power to eventually vanquish the greatest evils in this world. As your part of the pact, you will be required to venture out into the world and bring good to it. Every action you take, everything you set out to do must have a positive effect on the world." She pauses. "How exactly you will go about this, is yours to figure out. There may come the day, though, when I ask for your aid, and you will have to answer." She paused for a while. "What do you say?"  
+Tymowyn stood there, thinking. What is happening here? Was she being genuine? But there was a warm feeling in his heart, like a warm tide, washing all his doubts away. He knew what to answer.  
+  
+"All right. What do I have to do?"  
+  
+"Touch me."  
+  
+Not sure about where to touch this giant unicorn, Tymowyn just stretched out his hand and gently moved his hand to make contact with Esvanias cheek. The glow around Esvania began to create strands of light moving from her to his fingers. The strands got thicker the closer he moved his hand. As he touched the cheek, for a fraction of a second he saw an enormous flash of light - then darkness.  
+  
+...  
+  
+When he came to his senses, Tymowyn felt himself lying on the ground. Opening his eyes, he saw the familiar canopies of trees around the sprite village above him. Sitting up, he noticed sprites were all gathered around him in a circle. The golden forest and Esvania were gone. The only thing he was left with was a strange feeling in his heart - something had changed. Something significant. He would have to think about what, exactly, had changed, later.  
+  
+He had more immediate matters to attend to.  
+  
+"Farina? Are you there?" - "Of course I am, my big, confused, friend", she giggled. "What happened? Do you know..." - "Yes, all sprites do." - "Anyway... I have to leave... do you still want to come with me?" Farina suddenly looked to the ground. "No... I don't..."  
+Since Tymowyn was just looking at her with a shocked face, she added: "Are you dumb, you dummy? I'm just messing with you! Let's go!"  
+  
+They said farewell to the villagers - many teary-eyed, especially Farinas mother - and then set out, Farina on Tymowyns shoulder, out of the forest and in direction of the trading post Berk on the coast, which they scouted out years before.  
+Tymowyn had read about more half-elves, like him, living in Amaranthia, which he wanted to visit.  
+  
+However, upon arriving in Berk, this proved to be a bigger challenge than he'd hoped for. It turned out that the traders in Berk did not particularily care about helping out a random half-elf without any gold on him. Eventually, upon promising to work as a deck-hand for the travel, a warm-hearted old gnome named Symothy Pelkhorn took pity in him and allowed him to travel on his boat.  
+The boat, however, was heading for Selouisé, right in the middle of the Empire of Calais.  
+This was not a problem, though, he thought. The Ashenwood bordered Calais, and he would have wanted to visit the wood-elves anyway, albeit later. It just meant that this visit would come first.  
+  
+All this was new for Tymowyn - traveling on a boat, being surrounded by other races than sun-elves and sprites, the work. However, he didn't complain, did his work and even started to joke around with the crew.  
+When he arrived in Selouisé, he was a little sad to leave the ship. The sailors invited him to a round in one of the local taverns and he gladly obliged.  
+  
+During the sail, his plan was to immediately travel east to the Ashenwood.  
+However, now that he was in Selouisé, he could not do it. This big city was just so entirely different from everything he had seen until then, that he had to experience more of it.  
+He wandered around the streets, taking everything in. The sounds of carts, of merchants praising their wares on the streets, the colors of the stands, the laundry hanging on lines between the buildings, the smell of freshly baked wares mixed with the less than pleasant smell of rotting garbage on the streets.  
+  
+After a few hours of this, while he was still walking the streets, there was a sudden scream, shuffling, and then more screams. When he arrived at the commotion, he came upon a man, blood dripping from a wound in his chest, a dagger laying beside him. If Tymowyn had listened, he would've heard people shouting for guards, others whispering "he was attacked, I saw this hooded figure running..."  
+But for Tymowyn, only the man existed in this moment. He was laying there, his breath slow and rattling, and he was coughing out blood. For some reason, Tymowyn knew what to do. He knelt down, placed his hand on the man's chest, and said "Don't worry, everything is going to be alright...", during which a golden light started to shine from between his hands and the man's chest, and Tymowyn saw the man's wounds closing.  
+There were gasps, and the people around jumped back. The man, however, felt his chest, coughed up blood one more time, after which his breath smoothed, and looked at Tymowyn: "I feel... good... It's not hurting anymore... Thank you."  
+This was when Tymowyn discovered what exactly had changed after the mysterious encounter in the woods.  
+  
+After this incidenct, Tymowyn was first taken by the guards, then quickly released. He was then approached by a healer that heard about what happened, Kerim Garlod, and was invited to practice at the local healer's quarters. There was no real method behind his reasoning, Tymowyn just thought "why not?" and agreed.  
+And so, Tymowyn and Farina spent the next two years in and around Selouisé.  
+  
+But the two still wanted to experience more of the world. Tymowyn heard of the Eldentree, and one day he decided to say his goodbyes and start traveling again.  
+Tymowyn and Farina were fascinated by the Eldentree and the wood elves, and decided to stay, for a while, in Dol Dalvion, a nearby town.  
+  
+After around a year of helping people in Dol Dalvion, Tymowyn had another vision of Esvania, his patron. She told him of demons, in Redwain.  
+  
+Tymowyn began his journey...
