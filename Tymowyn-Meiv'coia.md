@@ -49,7 +49,7 @@ Tymowyn stood there, thinking. What is happening here? Was she being genuine? Bu
   
 "Touch me."  
   
-Not sure about where to touch this giant unicorn, Tymowyn just stretched out his hand and gently moved his hand to make contact with Esvanias cheek. The glow around Esvania began to create strands of light moving from her to his fingers. The strands got thicker the closer he moved his hand. As he touched the cheek, for a fraction of a second he saw an enormous flash of light - and darkness again.  
+Not sure about where to touch this giant unicorn, Tymowyn just stretched out his hand and gently moved it to make contact with Esvanias cheek. The glow around Esvania began to create strands of light moving from her to his fingers. The strands got thicker the closer he moved his hand. As he touched the cheek, for a fraction of a second he saw an enormous flash of light - and darkness again.  
   
 ...  
   
