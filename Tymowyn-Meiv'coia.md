@@ -93,7 +93,7 @@ A huge coughing fit almost instantly made him stop. The dwarf laughed. "Not a sm
 
 After a few minutes, he felt different, not quite like he ever felt before. It was not an unpleasant feeling. He felt very relaxed. The dwarf, watching him, said: "What'd I say? Even better, aight?"
 
-"Yeah, not bad. Not bad at all. I'm Tymowyn. Who are you?" The dwarf introduced himself as Grimror, the Seeker. They both spent the afternoon together on that hill, talking about their journey until now. 
+"Yeah, not bad. Not bad at all. I'm Tymowyn. Who are you?" The dwarf introduced himself as Grimror, the Seeker. They both spent the afternoon together on that hill, talking about their journey so far. 
 
 Grimror left in the evening, continuing his journey.  
 Tymowyn and Farina, though, were so fascinated by the Eldentree and the wood elves, that they decided to stay in Dol Dalvion, a nearby town.  
