@@ -83,7 +83,20 @@ After this incidenct, Tymowyn was first taken by the guards, then quickly releas
 And so, Tymowyn and Farina spent the next two years in and around Selouisé.  
   
 But the two still wanted to experience more of the world. Tymowyn heard of the Eldentree, and one day he decided to say his goodbyes and start traveling again.  
-Tymowyn and Farina were fascinated by the Eldentree and the wood elves, and decided to stay, for a while, in Dol Dalvion, a nearby town.  
+
+When Tymowyn arrived at the huge Eldentree, he could just take in the sight. There were small shrines draped around the tree, dozens of wood elves were busy praying in them. From where he was standing, he could see rays of the sun illuminate droplets of water falling from the leaves of the giant tree, as it had just rained a couple of hours ago.
+
+Completely absorbed in the sight, he had not noticed someone walking up beside him: "Aye, pretty nice sight, ain'it?" He looked beside him and saw a dwarf with a long, bushy grey beard. Much of his gear was made from the remains of various vicious beasts, covering him with various hides, bones, and teeth. "Ya know what'd make the sight even mo' impressive? This stuff aight 'ere!" And the dwarf handed Tymowyn a glimming tube of parchment, stuffed with what looked like herbs, while exhaling a big bubble of smoke.  
+
+Tymowyn took the tube. It looked like the ones he had seen more dubious folk use, but this dwarf did not look dubious, he was an impressive sight. Tymowyn had already thought of trying things like this... He put the tube between his lips and started inhaling.  
+A huge coughing fit almost instantly made him stop. The dwarf laughed. "Not a smoker, aight?" Not discouraged, Tymowyn took another, more careful puff. This time he did not cough.  
+
+After a few minutes, he felt different, not quite like he ever felt before. It was not an unpleasant feeling. He felt very relaxed. The dwarf, watching him, said: "What'd I say? Even better, aight?"
+
+"Yeah, not bad. Not bad at all. I'm Tymowyn. Who are you?" The dwarf introduced himself as Grimror, the Seeker. They both spent the afternoon together on that hill, talking about their journey until now. 
+
+Grimror left in the evening, continuing his journey.  
+Tymowyn and Farina, though, were so fascinated by the Eldentree and the wood elves, that they decided to stay in Dol Dalvion, a nearby town.  
   
 After around a year of helping people in Dol Dalvion, Tymowyn had another vision of Esvania, his patron. She told him of demons, in Redwain.  
   
