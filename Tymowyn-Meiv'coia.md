@@ -19,7 +19,7 @@
 
 ## Backstory
 
-Tymowyn Meiv'coia (Meiv'coia: To balance life) was born in Yosmyar, a sun elven society in the Shiverdales, lead by the exiled House of Arothil. His mother was the sun elf Sai'sivy, while his father was Arthur Greenstein, a traveling human bard. Arthur was traveling to gather stories, when he accidentally stumbled upon the elves in Yosmyar. The sun elves don't tolerate visitors, so he was immediately driven away, but Sai'sivy secretly went after him, as she wasn't as closed-minded as the rest of the elves. Sai'sivy and Arthur had a secret liaison, lasting about a month, while Arthur stayed near Yosmyar.  
+Tymowyn Meiv'coia (Meiv'coia: To balance life) was born in Yosmyar, a sun elven society in the Shiverdales, lead by the exiled House of Arothil. His mother was the sun elf Sai'sivy, while his father was Arthur Greenstein, a traveling human bard. Arthur was traveling to gather stories, when he accidentally stumbled upon the elves in Yosmyar. The sun elves don't tolerate visitors, so he was immediately driven away, but Sai'sivy Meiv'coia secretly went after him, as she wasn't as closed-minded as the rest of the elves. Sai'sivy and Arthur had a secret liaison, lasting about a month, while Arthur stayed near Yosmyar.  
 One day, though, he simply vanished. Some time later, it became apparent that Sai'sivy was pregnant. Not having an official mate, it was wildly speculated who the father was. While it was not a taboo having an unmarital child, the outrage was vast as the child was discovered to be half human.  
 Sai'sivy was allowed to stay and raise her child in Yosmyar, but the circumstances lead to her and her childs status as social outcasts.  
   
