@@ -24,7 +24,7 @@ One day, though, he simply vanished. Some time later, it became apparent that Sa
 Sai'sivy was allowed to stay and raise her child in Yosmyar, but the circumstances lead to her and her childs status as social outcasts.  
 
 The years passed by, and while being an outcast is certainly not the perfect environment to raise a child in, Tymowyns loving mother tried making his childhood as good as it could be.  
-It was not easy, though, as the other sun elven kids were bullying Tymowyn, and he started leaving the village more and more.  
+It was not easy, though, as the other sun elven kids were bullying Tymowyn. He started playing alone, in the forest, more and more, and sometimes staying away for days.  
 Sai'sivy feared that her sons withdrawing and the teachers dislike of him would leave him without education that he may need later in life. Thus, she begged Karomis Arothil to give Tymowyn lessons. He was one of the many grandchildren of the village elder, Kelqen Arothil.  
 Karomis and Sai'sivy had a romance, many, many years ago, so Karomis gave in. During Tymowyns teen years, he gave Tymowyn secret lessons, on topics Karomis himself found interesting. Tymowyn greatly enjoyed learning, and Karomis was a good teacher. Tymowyn devoured the books given to him, and learnt many things from Karomis, about the way of the words, arcana, history, geography and the elven societies.  
   
