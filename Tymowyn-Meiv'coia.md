@@ -84,7 +84,7 @@ And so, Tymowyn and Farina spent the next two years in and around Selouisé.
   
 But the two still wanted to experience more of the world. Tymowyn heard of the Eldentree, and one day he decided to say his goodbyes and start traveling again.  
 
-When Tymowyn arrived at the huge Eldentree, he could just take in the sight. There were small shrines draped around the tree, dozens of wood elves were busy praying in them. From where he was standing, he could see rays of the sun illuminate droplets of water falling from the leaves of the giant tree, as it had just rained a couple of hours ago.
+When Tymowyn arrived at the huge Eldentree, he could just do nothing but take in the sight. There were small shrines draped around the tree, dozens of wood elves were busy praying in them. From where he was standing, he could see rays of the sun illuminate droplets of water falling from the leaves of the giant tree, as it had just rained a couple of hours ago.
 
 Completely absorbed in the sight, he had not noticed someone walking up beside him: "Aye, pretty nice sight, ain'it?" He looked beside him and saw a dwarf with a long, bushy grey beard. Much of his gear was made from the remains of various vicious beasts, covering him with various hides, bones, and teeth. "Ya know what'd make the sight even mo' impressive? This stuff aight 'ere!" And the dwarf handed Tymowyn a glimming tube of parchment, stuffed with what looked like herbs, while exhaling a big bubble of smoke.  
 
