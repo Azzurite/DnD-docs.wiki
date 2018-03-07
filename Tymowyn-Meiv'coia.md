@@ -8,11 +8,11 @@
 * Mother sun elf, father human
 * Was a social outcast due to his halfblood status
 * Has found friends in a village of sprites, and one in particular, Farina
-* Saw a vision of Esvania, an ancient powerful unicorn, on his 20th birthday
+* Saw a vision of Esvania, an ancient powerful unicorn, on his 18th birthday
 * Entered a pact with her to bring good to the world
 * Set out with Farina to do just that
-* Spent two years in Dol Dalvion in the Kingdom of Valais, helping people there
-* ??? Mercenary ???
+* Spent two years in Selouisé and two in Dol Dalvion in the Kingdom of Valais, helping people there
+* Was then called by his patron to Redwain
 
 
 ![Tymowyn](https://abload.de/img/tymowynfjogj.jpg)
