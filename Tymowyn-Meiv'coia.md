@@ -63,7 +63,7 @@ Since Tymowyn was just looking at her with a shocked face, she added: "Are you d
 They said farewell to the villagers - many teary-eyed, especially Farinas mother - and then set out, Farina on Tymowyns shoulder, out of the forest and in direction of the trading post Berk on the coast, which they scouted out years before.  
 Tymowyn had read about more half-elves, like him, living in Amaranthia, which he wanted to visit.  
   
-However, upon arriving in Berk, this proved to be a bigger challenge than he'd hoped for. It turned out that the traders in Berk did not particularily care about helping out a random half-elf without any gold on him. Eventually, upon promising to work as a deck-hand for the travel, a warm-hearted old gnome named Symothy Pelkhorn took pity in him and allowed him to travel on his boat.  
+However, upon arriving in Berk, getting to Amaranthia proved to be a bigger challenge than he'd hoped for. It turned out that the traders in Berk did not particularily care about helping out a random half-elf without any gold on him. Eventually, upon promising to work as a deck-hand for the travel, a warm-hearted old gnome named Symothy Pelkhorn took pity in him and allowed him to travel on his boat.  
 The boat, however, was heading for Selouisé, right in the middle of the Empire of Calais.  
 This was not a problem, though, he thought. The Ashenwood bordered Calais, and he would have wanted to visit the wood-elves anyway, albeit later. It just meant that this visit would come first.  
   
