@@ -3,7 +3,7 @@
 ### Cantrips: 2
 
 * Eldritch Blast
-* Truestrike
+* Prestidigitation
 
 ### Spells
 
