@@ -16,6 +16,7 @@
 | ----- | -------------- | -------------------------- |
 | 1     | Cure Wounds    |                            |
 | 1     | Witch Bolt     | 1d12=6,5 sp. attack        |
+| 1     | Hex            |                            |
 
 #### Potential spells
 
