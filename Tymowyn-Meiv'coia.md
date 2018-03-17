@@ -1,5 +1,5 @@
 * Half-sun-elf-half-human
-* Age 24
+* Age 22
 
 ## Quick summary:
 
