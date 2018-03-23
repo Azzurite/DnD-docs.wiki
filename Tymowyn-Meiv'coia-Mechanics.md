@@ -45,7 +45,7 @@
 
 ### Cantrips: 3
 * Eldritch Blast
-* Truestrike
+* **Truestrike**
 * Prestidigitation
 
 ### Spells
@@ -62,10 +62,11 @@
 | 2     | Invisibility   |                            |
 | 2     | Flaming Sphere | 2d6=7 fire dex save        |
 | 1     | Witch Bolt     | 2d12=13 sp. attack         |
+| 1     | Witch Bolt     | 2d12=13 sp. attack         |
 
 ### Feats
 
-* Inspiring Leader
+* **Inspiring Leader**
 
 ## Level 5
 
@@ -78,14 +79,14 @@
 | 1     | 1      |
 | Total | 6      |
 
-| Level | Name           | Notes                      |
-| ----- | -------------- | -------------------------- |
-| 1     | Cure Wounds    |                            |
-| 2     | Invisibility   |                            |
-| 3     | Revivify       |                            |
-| 2     | Flaming Sphere | 3d6=10,5 fire dex save     |
-| 3     | Thunder Step   | 3d10=16,5 thunder con save |
-| 1     | Witch Bolt     | 2d12=19,5 sp. attack       |
+| Level | Name             | Notes                      |
+| ----- | ---------------- | -------------------------- |
+| 1     | Cure Wounds      |                            |
+| 2     | Invisibility     |                            |
+| 3     | **Revivify**     |                            |
+| 2     | Flaming Sphere   | 3d6=10,5 fire dex save     |
+| 3     | **Thunder Step** | 3d10=16,5 thunder con save |
+| 1     | Witch Bolt       | 2d12=19,5 sp. attack       |
 
 #### Potential spells
 
