@@ -7,7 +7,7 @@ Wood Elf Rogue Inquisitive, 41 years old
 * A decision by his elders that resulted in innocent humans dying or having to resettle made him leave home
 * Searched for a better place to live, but didn't find one
 * Eventually settled in Marthill, working as a private investigator for 7 years
-* Now, at 41, trying out something else
+* Now, at 41, trying out something else because work is sparse
 
 # Story
 
