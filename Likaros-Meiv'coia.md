@@ -73,4 +73,4 @@ Likaros mainly tried to find honest work, catching thieves, murderers or other c
 
 ## Now
 
-Lately, he had to sell his second hand crossbow, his elven longbow and his well-made magnifying glass, among other things, just to stay afloat.
+Lately, he had to sell his second hand crossbow, his elven longbow and his well-made magnifying glass, among other things, just to stay afloat. He's now trying out other things to make money.
