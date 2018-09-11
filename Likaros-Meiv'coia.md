@@ -1,5 +1,7 @@
 Wood Elf Rogue Inquisitive, 41 years old
 
+![](https://i.imgur.com/5CRpHev.jpg)
+
 # Summary
 
 * Born in `XYZ`
