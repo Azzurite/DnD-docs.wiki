@@ -42,7 +42,7 @@ Likaros mainly tried to find honest work, catching thieves, murderers or other c
 
 * Jennoa Elceran - Half-elf female maid in the Goat Hoof Inn
 * Irene Mistleaf - Human female guard
-* Maya Smitrok- Human female priest of a temple/church of Helion of the Arena
+* Maya Smitrok- Human female priest of a temple/church of Helion of the Arena _(same god as Lasses)_
 * Various shorter-lived ones
 
 **Friends**
