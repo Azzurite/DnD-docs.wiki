@@ -58,7 +58,7 @@ Likaros mainly tried to find honest work, catching thieves, murderers or other c
 
 **Friends**
 
-* Silas Taldorin - Half-Elf guard captain, best friend, contact to many jobs the guards offer
+* Silas Taldorin - Half-Elf guard, best friend, contact to many jobs the guards offer
 * Kerrim Heldorn - Human male Innkeep of the Goat Hoof Inn
 * Kargrim (& Mela) Rorithim - Dwarf male (female) merchants, Kargrim specializing in trade logistics, Mela having a general shop
 
